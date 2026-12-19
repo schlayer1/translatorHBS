@@ -71,7 +71,9 @@ export const translationManager = {
           apiKey: settings.apiKey,
         });
 
-        const modelName = geminiRes.modelUsed === 'gemini-4-hydrogen'
+        const modelName = geminiRes.modelUsed === 'gemini-helium'
+          ? 'Gemini Helium'
+          : geminiRes.modelUsed === 'gemini-4-hydrogen'
           ? 'Gemini 4 Hydrogen'
           : geminiRes.modelUsed === 'gemini-3.6-flash'
           ? 'Gemini 3.6 Flash'
